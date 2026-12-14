@@ -53,6 +53,9 @@ node app.js
 ```
 
 **Result:** Node.js was installed successfully and a JavaScript program was executed.
+### Node.js Installation Screenshot
+
+![Node.js Installation](nodejs-installation.png)
 
 ---
 
