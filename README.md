@@ -27,6 +27,10 @@ Node.js is an open-source, cross-platform JavaScript runtime environment used to
 - Web server creation
 - API development
 
+  ### Node.js Installation Screenshot
+
+![Node.js Installation](nodejs-installation.png)
+
 ## 2. Express.js
 
 Express.js is a lightweight web application framework built on Node.js. It is used to create web servers and REST APIs.
