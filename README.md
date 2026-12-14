@@ -232,6 +232,10 @@ Open `http://localhost:4200` if it does not open automatically.
 
 **Result:** Angular CLI was installed successfully and an Angular application was created and executed.
 
+### Angular Installation Screenshot
+
+![Angular Installation](Angular-installation-screen.png)
+
 ---
 
 ## Conclusion
