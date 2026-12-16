@@ -1,6 +1,82 @@
-# Full Stack Development – Learning Journal
+# Full Stack Development 
 
-## Introduction
+## About This Repository
 
-Full Stack Development is the process of developing both the frontend and backend of a web application. It involves designing user interfaces, developing server-side applications and managing databases.
+Welcome to my Full Stack Development Learning Journal!
 
+This repository documents my learning journey in Full Stack Development. It includes the concepts, tools, technologies, installation procedures, practical exercises and projects that I learn throughout the course.
+
+The main objective of this journal is to understand how frontend, backend and database technologies work together to develop complete web applications.
+
+## Learning Objectives
+
+- Understand the fundamentals of Full Stack Development.
+- Learn frontend and backend technologies.
+- Understand database management and connectivity.
+- Practise coding using different development tools.
+- Develop interactive and responsive web applications.
+- Gain practical experience through hands-on exercises and projects.
+
+
+## Learning Roadmap
+
+1. Foundation of Full Stack Development
+2. Frontend Development Fundamentals
+3. Node.js Installation and Practice
+4. Express.js Installation and Practice
+5. React.js Installation and Practice
+6. MongoDB Installation and Practice
+7. Angular Installation and Practice
+8. Full Stack Application Development
+
+## Weekly Learning Journals
+
+This section contains my weekly learning activities, practical exercises, commands, outputs and screenshots.
+
+| Week | Topics | Journal |
+|---|---|---|
+| Week 1 | Foundation of Full Stack Development tools and technologies | [View Week 1](Journals/Week1-Journal.md) |
+| Week 2 | Basic Frameworks | [View Week 2](Journals/Week2-Journal.md) |
+
+
+*Update the topics and links according to your actual weekly activities.*
+
+## Practical Exercises
+
+The practical exercises include:
+
+- Installing and configuring development tools.
+- Creating and executing JavaScript programs.
+- Developing a basic Express.js server.
+- Creating React components.
+- Performing MongoDB database operations.
+- Creating Angular applications.
+- Testing applications using browsers and development tools.
+
+## Repository Structure
+
+```text
+Full-Stack-Development/
+│
+├── README.md
+│
+├── Journals/
+│   ├── Week1-Journal.md
+│   ├── Week2-Journal.md
+│   
+```
+
+## Learning Outcomes
+
+Through this learning journey, I aim to:
+
+- Understand the complete web development process.
+- Develop frontend interfaces and backend applications.
+- Connect applications with databases.
+- Use modern development tools effectively.
+- Build and test full stack web applications.
+- Improve programming and problem-solving skills.
+
+## Conclusion
+
+This repository serves as a record of my continuous learning and practical experience in Full Stack Development. It will be updated regularly with new concepts, exercises, screenshots and projects as I progress through the course.
