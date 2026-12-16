@@ -182,3 +182,11 @@ Full Stack Development combines frontend technologies, backend frameworks, datab
 5. https://www.mongodb.com/
 6. https://angular.dev/
 7. https://git-scm.com/
+
+---
+
+## Next Week
+
+Continue to Week 2:
+
+[Click here to view Week 2 Journal](week2-Journal.md)
