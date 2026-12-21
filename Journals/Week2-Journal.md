@@ -231,10 +231,8 @@ Open `http://localhost:4200` if it does not open automatically.
 
 Through this learning journal, I learned the installation, configuration and basic execution of five important full stack development technologies: Node.js, Express.js, React.js, MongoDB and Angular. These technologies help in developing modern, dynamic and database-driven web applications.
 
-## References
+## Next Week
 
-1. [Node.js Official Website](https://nodejs.org/)
-2. [Express.js Official Website](https://expressjs.com/)
-3. [React.js Official Website](https://react.dev/)
-4. [MongoDB Official Website](https://www.mongodb.com/)
-5. [Angular Official Website](https://angular.dev/)
+Continue to Week 2:
+
+[Click here to view Week 3 Journal](Week3-Journal.md)
