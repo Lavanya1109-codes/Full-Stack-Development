@@ -180,4 +180,4 @@ Full Stack Development combines frontend technologies, backend frameworks, datab
 
 Continue to Week 2:
 
-[Click here to view Week 2 Journal](week2-Journal.md)
+[Click here to view Week 2 Journal](Week2-Journal.md)
