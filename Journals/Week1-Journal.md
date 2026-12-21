@@ -173,15 +173,6 @@ git --version
 
 Full Stack Development combines frontend technologies, backend frameworks, databases and development tools to build complete web applications. Learning these foundations provides the knowledge required to develop, test, manage and maintain modern web applications.
 
-## References
-
-1. https://developer.mozilla.org/
-2. https://nodejs.org/
-3. https://expressjs.com/
-4. https://react.dev/
-5. https://www.mongodb.com/
-6. https://angular.dev/
-7. https://git-scm.com/
 
 ---
 
