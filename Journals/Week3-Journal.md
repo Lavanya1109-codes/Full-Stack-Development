@@ -1,4 +1,4 @@
-# JavaScript Experiment Lab – Learning Journal
+# JavaScript Experiment Lab
 
 ## Project Title
 **Student Record Explorer – JavaScript Experiment Lab**
