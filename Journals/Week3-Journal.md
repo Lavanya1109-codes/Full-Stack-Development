@@ -217,6 +217,14 @@ The imported records are validated before being displayed in the application.
 9. Import the previously exported JSON file.
 10. Reset the sample records when required.
 
+## Live Project
+
+[Student Record Explorer – View Live Website](https://lavanya1109-codes.github.io/Full-Stack-Development/JavaScript/)
+
+## GitHub Source Code
+
+[View Source Code](../JavaScript/)
+
 ## 8. Testing
 
 The following test cases are used to verify the application.
