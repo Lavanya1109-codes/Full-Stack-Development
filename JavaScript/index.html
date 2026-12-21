@@ -5,10 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Student Record Explorer</title>
+    <title>StudentHub | Academic Dashboard</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
@@ -16,186 +15,220 @@
 
 <body>
 
-<div class="app-layout">
+<div class="app">
 
     <!-- SIDEBAR -->
     <aside class="sidebar">
 
-        <div class="brand">
-            <div class="brand-logo">S</div>
+        <div class="logo">
+            <div class="logo-icon">S</div>
             <div>
-                <h2>Student<span>Hub</span></h2>
-                <small>ACADEMIC MANAGEMENT</small>
+                <h2>Student<span>Hub.</span></h2>
+                <small>ACADEMIC PLATFORM</small>
             </div>
         </div>
 
-        <p class="menu-label">MAIN MENU</p>
+        <div class="menu-heading">MENU</div>
 
-        <nav class="navigation">
-            <a href="#dashboard" class="nav-link active">
-                <span>▦</span> Dashboard
+        <nav>
+            <a href="#dashboard" class="nav-item active">
+                <span>⌂</span> Overview
             </a>
 
-            <a href="#addStudent" class="nav-link">
+            <a href="#addStudent" class="nav-item">
                 <span>＋</span> Add Student
             </a>
 
-            <a href="#records" class="nav-link">
+            <a href="#records" class="nav-item">
                 <span>▤</span> Student Records
             </a>
 
-            <a href="#fileManagement" class="nav-link">
-                <span>⇅</span> File Management
+            <a href="#fileManagement" class="nav-item">
+                <span>⇅</span> Data Management
             </a>
         </nav>
 
         <div class="sidebar-bottom">
-            <div class="help-card">
-                <div class="help-icon">✦</div>
-                <h3>JavaScript Lab</h3>
-                <p>Learn by building real-world applications.</p>
+            <div class="sidebar-card">
+                <div class="star">✦</div>
+                <h3>Learning Lab</h3>
+                <p>Turning data into meaningful insights.</p>
+                <span>JAVASCRIPT PROJECT</span>
             </div>
 
-            <div class="sidebar-footer">
-                <span class="online-dot"></span>
-                System Online
+            <div class="user-profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student Portal</strong>
+                    <small>Administrator</small>
+                </div>
+                <span class="online">●</span>
             </div>
         </div>
 
     </aside>
 
 
-    <!-- MAIN CONTENT -->
-    <main class="main-content">
+    <!-- MAIN -->
+    <main class="main">
 
-        <!-- TOP BAR -->
-        <div class="topbar">
+        <!-- HEADER -->
+        <header class="header" id="dashboard">
+
             <div>
-                <p class="breadcrumb">Workspace / Dashboard</p>
-                <h1>Student Dashboard</h1>
+                <p class="breadcrumb">Workspace / Overview</p>
+                <h1>Dashboard Overview</h1>
+                <p class="subtitle">
+                    Welcome back! Here's what's happening with your students.
+                </p>
             </div>
 
-            <div class="profile">
-                <div class="profile-icon">🎓</div>
-                <div>
-                    <strong>Student Portal</strong>
-                    <small>Academic Overview</small>
+            <div class="header-right">
+                <div class="date-card">
+                    <span>◷</span>
+                    <div>
+                        <strong id="currentDate">Academic Dashboard</strong>
+                        <small>Today</small>
+                    </div>
                 </div>
+                <div class="header-avatar">🎓</div>
             </div>
-        </div>
+
+        </header>
 
 
-        <!-- WELCOME SECTION -->
-        <section class="welcome-banner" id="dashboard">
+        <!-- HERO -->
+        <section class="hero">
 
-            <div class="welcome-content">
-                <span class="welcome-tag">✦ STUDENT MANAGEMENT SYSTEM</span>
+            <div class="hero-content">
 
-                <h2>Manage Your Students.<br>
-                    Track Their <span>Success.</span>
+                <div class="hero-label">
+                    <span>✦</span> SMART STUDENT MANAGEMENT
+                </div>
+
+                <h2>
+                    Every Student.<br>
+                    Every Achievement.<br>
+                    <span>One Smart Platform.</span>
                 </h2>
 
                 <p>
-                    A smarter way to organize student records,
-                    monitor academic performance and manage data.
+                    Organize student information, monitor academic
+                    performance and manage records effortlessly.
                 </p>
 
-                <a href="#addStudent" class="welcome-button">
-                    + Add New Student
+                <a href="#addStudent" class="hero-button">
+                    + Add New Student <span>→</span>
                 </a>
+
             </div>
 
-            <div class="welcome-decoration">
-                <div class="circle circle-one"></div>
-                <div class="circle circle-two"></div>
-                <div class="welcome-emoji">🎓</div>
+            <div class="hero-art">
+                <div class="art-circle circle-a"></div>
+                <div class="art-circle circle-b"></div>
+                <div class="art-circle circle-c"></div>
+
+                <div class="art-card">
+                    <div class="art-icon">🎓</div>
+                    <h3>Learn.</h3>
+                    <h3>Grow.</h3>
+                    <h3 class="gradient-text">Succeed.</h3>
+                    <p>Empowering every learner.</p>
+                </div>
+
+                <div class="floating-icon icon-one">✦</div>
+                <div class="floating-icon icon-two">✧</div>
             </div>
 
         </section>
 
 
-        <!-- STATISTICS -->
-        <section class="dashboard">
+        <!-- STATS -->
+        <div class="section-heading">
+            <div>
+                <span class="section-label">QUICK INSIGHTS</span>
+                <h2>Academic Statistics</h2>
+            </div>
+            <span class="live-label">● LIVE DATA</span>
+        </div>
 
-            <div class="stat-card">
+        <section class="stats">
+
+            <div class="stat-card purple-card">
                 <div class="stat-top">
-                    <div class="stat-icon purple">♙</div>
-                    <span class="stat-label">STUDENTS</span>
+                    <div class="stat-icon">♙</div>
+                    <span class="stat-caption">STUDENTS</span>
                 </div>
-
                 <h2 id="totalStudents">0</h2>
                 <p>Total Registered Students</p>
+                <div class="stat-decoration">01</div>
             </div>
 
-            <div class="stat-card">
+            <div class="stat-card blue-card">
                 <div class="stat-top">
-                    <div class="stat-icon blue">▥</div>
-                    <span class="stat-label">PERFORMANCE</span>
+                    <div class="stat-icon">▥</div>
+                    <span class="stat-caption">AVERAGE SCORE</span>
                 </div>
-
-                <h2><span id="averageMarks">0</span><small>/100</small></h2>
-                <p>Average Academic Score</p>
+                <h2><span id="averageMarks">0</span><small> / 100</small></h2>
+                <p>Overall Academic Performance</p>
+                <div class="stat-decoration">02</div>
             </div>
 
-            <div class="stat-card">
+            <div class="stat-card orange-card">
                 <div class="stat-top">
-                    <div class="stat-icon orange">★</div>
-                    <span class="stat-label">TOP SCORE</span>
+                    <div class="stat-icon">★</div>
+                    <span class="stat-caption">HIGHEST SCORE</span>
                 </div>
-
-                <h2><span id="highestMark">0</span><small>/100</small></h2>
-                <p>Highest Student Mark</p>
+                <h2><span id="highestMark">0</span><small> / 100</small></h2>
+                <p>Best Academic Achievement</p>
+                <div class="stat-decoration">03</div>
             </div>
 
         </section>
 
 
         <!-- ADD STUDENT -->
-        <section class="card" id="addStudent">
+        <section class="content-card" id="addStudent">
 
-            <div class="section-title">
+            <div class="card-heading">
                 <div>
-                    <span class="eyebrow">STUDENT MANAGEMENT</span>
-                    <h2>Add New Student</h2>
-                    <p>Enter student academic information below.</p>
+                    <span class="section-label">NEW REGISTRATION</span>
+                    <h2>Add Student Details</h2>
+                    <p>Fill in the information to register a student.</p>
                 </div>
-
-                <div class="section-symbol">＋</div>
+                <div class="heading-icon">＋</div>
             </div>
 
             <form id="studentForm">
 
-                <div class="form-group">
+                <div class="input-group">
                     <label for="studentName">Student Name</label>
-                    <input
-                        type="text"
-                        id="studentName"
-                        placeholder="Enter full name"
-                        required>
+                    <input id="studentName"
+                           type="text"
+                           placeholder="Enter student's full name"
+                           required>
                 </div>
 
-                <div class="form-group">
+                <div class="input-group">
                     <label for="subject">Subject</label>
-                    <input
-                        type="text"
-                        id="subject"
-                        placeholder="Enter subject"
-                        required>
+                    <input id="subject"
+                           type="text"
+                           placeholder="Enter subject name"
+                           required>
                 </div>
 
-                <div class="form-group">
+                <div class="input-group">
                     <label for="mark">Academic Marks</label>
-                    <input
-                        type="number"
-                        id="mark"
-                        placeholder="0 - 100"
-                        min="0"
-                        max="100"
-                        required>
+                    <input id="mark"
+                           type="number"
+                           min="0"
+                           max="100"
+                           placeholder="Enter marks (0–100)"
+                           required>
                 </div>
 
-                <button type="submit" class="primary-btn">
-                    + Add Student Record
+                <button type="submit" class="add-button">
+                    + Register Student
                 </button>
 
             </form>
@@ -203,29 +236,27 @@
         </section>
 
 
-        <!-- STUDENT TABLE -->
-        <section class="card" id="records">
+        <!-- RECORDS -->
+        <section class="content-card" id="records">
 
-            <div class="section-title records-heading">
+            <div class="card-heading records-heading">
                 <div>
-                    <span class="eyebrow">ACADEMIC DATABASE</span>
+                    <span class="section-label">STUDENT DATABASE</span>
                     <h2>Student Records</h2>
-                    <p>View and manage all registered students.</p>
+                    <p>Search, view and manage academic information.</p>
                 </div>
 
-                <div class="record-badge">● Live Records</div>
+                <span class="records-status">● Database Active</span>
             </div>
 
-            <div class="search-wrapper">
+            <div class="search-box">
                 <span>⌕</span>
-                <input
-                    type="text"
-                    id="searchInput"
-                    placeholder="Search by student name or subject...">
+                <input type="text"
+                       id="searchInput"
+                       placeholder="Search student by name or subject...">
             </div>
 
-            <div class="table-container">
-
+            <div class="table-wrapper">
                 <table>
                     <thead>
                         <tr>
@@ -239,9 +270,7 @@
                     </thead>
 
                     <tbody id="studentTable"></tbody>
-
                 </table>
-
             </div>
 
             <p id="emptyMessage" class="empty-message">
@@ -251,52 +280,49 @@
         </section>
 
 
-        <!-- FILE MANAGEMENT -->
-        <section class="card" id="fileManagement">
+        <!-- IMPORT EXPORT -->
+        <section class="content-card" id="fileManagement">
 
-            <div class="section-title">
+            <div class="card-heading">
                 <div>
-                    <span class="eyebrow">DATA OPERATIONS</span>
-                    <h2>Import & Export</h2>
-                    <p>Securely manage your student records using JSON files.</p>
+                    <span class="section-label">FILE OPERATIONS</span>
+                    <h2>Import & Export Data</h2>
+                    <p>Manage student information using JSON files.</p>
                 </div>
-
-                <div class="section-symbol">⇅</div>
+                <div class="heading-icon">⇅</div>
             </div>
 
-            <div class="file-panel">
+            <div class="data-panel">
 
-                <div class="file-description">
-                    <div class="file-icon">📁</div>
+                <div class="data-info">
+                    <div class="data-icon">📂</div>
                     <div>
-                        <h3>Student Data Backup</h3>
-                        <p>Save your records or restore previously exported data.</p>
+                        <h3>Student Data Management</h3>
+                        <p>Backup your records or restore previously saved data.</p>
                     </div>
                 </div>
 
-                <div class="button-group">
+                <div class="data-buttons">
 
-                    <button onclick="exportJSON()" class="export-btn">
+                    <button onclick="exportJSON()" class="export-button">
                         ↓ Export JSON
                     </button>
 
-                    <button
-                        onclick="document.getElementById('importFile').click()"
-                        class="import-btn">
+                    <button onclick="document.getElementById('importFile').click()"
+                            class="import-button">
                         ↑ Import JSON
                     </button>
 
-                    <button onclick="resetData()" class="reset-btn">
+                    <button onclick="resetData()" class="reset-button">
                         ↻ Reset Data
                     </button>
 
                 </div>
 
-                <input
-                    type="file"
-                    id="importFile"
-                    accept=".json,application/json"
-                    hidden>
+                <input type="file"
+                       id="importFile"
+                       accept=".json,application/json"
+                       hidden>
 
                 <p id="message" role="status" aria-live="polite"></p>
 
@@ -308,14 +334,11 @@
         <!-- FOOTER -->
         <footer>
             <div>
-                <strong>StudentHub</strong>
+                <strong>StudentHub.</strong>
                 <span> | JavaScript Experiment Lab</span>
             </div>
 
-            <p>
-                Built with HTML • CSS • JavaScript
-            </p>
-
+            <p>Designed with creativity & built with code.</p>
             <p>© 2026 Student Record Explorer</p>
         </footer>
 
@@ -325,6 +348,16 @@
 
 <script src="script.js"></script>
 
+<script>
+    const dateElement = document.getElementById("currentDate");
+
+    if (dateElement) {
+        dateElement.textContent = new Date().toLocaleDateString(
+            "en-IN",
+            { day: "numeric", month: "short", year: "numeric" }
+        );
+    }
+</script>
+
 </body>
 </html>
-
