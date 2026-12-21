@@ -62,7 +62,7 @@ This section contains my weekly learning activities, practical exercises, comman
 |---|---|---|
 | Week 1 | Foundation of Full Stack Development and basic tools | [View Week 1](Journals/Week1-Journal.md) |
 | Week 2 | Node.js and Express.js | [View Week 2](Journals/Week2-Journal.md) |
-| Week 3 | React.js | [View Week 3](Journals/Week3-Journal.md) |
+| Week 3 | JavaScript fundamentals and Student Record Explorer  | [View Week 3](Journals/Week3-Journal.md) |
 
 *Update the topics and links according to your actual weekly activities.*
 
