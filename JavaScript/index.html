@@ -1,106 +1,137 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Student Record Explorer</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
 </head>
 
 <body>
 
-    <div class="container">
+    <header class="header">
+        <h1>🎓 Student Record Explorer</h1>
+        <p>JavaScript Experiment Lab</p>
+        <small>Functions | Arrays | Strings | Objects | File Handling</small>
+    </header>
 
-        <!-- Header -->
-        <header>
-            <div>
-                <h1>Student Record Explorer</h1>
-                <p>Smart Academic Record Management System</p>
-            </div>
+    <main class="container">
 
-            <div class="header-icon">🎓</div>
-        </header>
+        <section class="welcome">
+            <h2>Student Management Dashboard</h2>
+            <p>Manage student records using JavaScript.</p>
+        </section>
 
-        <!-- Dashboard Statistics -->
-        <section class="dashboard">
+        <!-- STATISTICS -->
+
+        <section class="stats">
 
             <div class="stat-card">
-                <div class="stat-icon">👨‍🎓</div>
                 <h3>Total Students</h3>
-                <h2 id="totalStudents">0</h2>
+                <p id="totalStudents">0</p>
             </div>
 
             <div class="stat-card">
-                <div class="stat-icon">📊</div>
                 <h3>Average Marks</h3>
-                <h2 id="averageMarks">0</h2>
+                <p id="averageMarks">0</p>
             </div>
 
             <div class="stat-card">
-                <div class="stat-icon">🏆</div>
                 <h3>Highest Mark</h3>
-                <h2 id="highestMark">0</h2>
+                <p id="highestMark">0</p>
             </div>
 
         </section>
 
-        <!-- Add Student -->
-        <section class="card">
+        <!-- ADD STUDENT -->
 
-            <h2>➕ Add New Student</h2>
+        <section class="panel">
+
+            <h2>Add New Student</h2>
 
             <form id="studentForm">
 
                 <div class="form-group">
-                    <label>Student Name</label>
-                    <input type="text" id="studentName"
-                        placeholder="Enter student name" required>
+                    <label for="studentName">Student Name</label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Enter student name"
+                        required
+                    >
                 </div>
 
                 <div class="form-group">
-                    <label>Subject</label>
-                    <input type="text" id="subject"
-                        placeholder="Enter subject" required>
+                    <label for="studentSubject">Subject</label>
+                    <input
+                        type="text"
+                        id="studentSubject"
+                        placeholder="Enter subject"
+                        required
+                    >
                 </div>
 
                 <div class="form-group">
-                    <label>Marks</label>
-                    <input type="number" id="mark"
-                        placeholder="Enter marks (0-100)"
-                        min="0" max="100" required>
+                    <label for="studentMark">Student Marks</label>
+                    <input
+                        type="number"
+                        id="studentMark"
+                        placeholder="Enter marks"
+                        min="0"
+                        max="100"
+                        step="1"
+                        required
+                    >
                 </div>
 
-                <button type="submit" class="primary-btn">
+                <button type="submit" class="btn primary">
                     Add Student
                 </button>
 
             </form>
 
+            <p id="formMessage" class="message"></p>
+
         </section>
 
-        <!-- Student Records -->
-        <section class="card">
+        <!-- SEARCH -->
+
+        <section class="panel">
+
+            <h2>Search Students</h2>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search by name or subject..."
+            >
+
+        </section>
+
+        <!-- STUDENT TABLE -->
+
+        <section class="panel">
 
             <div class="section-heading">
+                <h2>Student Records</h2>
 
-                <h2>📋 Student Records</h2>
-
-                <input type="text" id="searchInput"
-                    placeholder="🔍 Search by name or subject">
-
+                <button id="resetButton" class="btn secondary" type="button">
+                    Reset Samples
+                </button>
             </div>
 
-            <div class="table-container">
+            <div class="table-wrapper">
 
                 <table>
 
                     <thead>
                         <tr>
                             <th>ID</th>
-                            <th>Student Name</th>
+                            <th>Name</th>
                             <th>Subject</th>
                             <th>Marks</th>
                             <th>Grade</th>
@@ -108,9 +139,7 @@
                         </tr>
                     </thead>
 
-                    <tbody id="studentTable">
-
-                    </tbody>
+                    <tbody id="studentTable"></tbody>
 
                 </table>
 
@@ -122,48 +151,47 @@
 
         </section>
 
-        <!-- File Operations -->
-        <section class="card">
+        <!-- JSON FILE HANDLING -->
 
-            <h2>📁 File Management</h2>
+        <section class="panel">
 
-            <p class="description">
-                Import and export student records using JSON files.
-            </p>
+            <h2>JSON File Handling</h2>
 
-            <div class="button-group">
+            <p>Import and export student records.</p>
 
-                <button onclick="exportJSON()" class="export-btn">
-                    ⬇ Export JSON
+            <div class="file-buttons">
+
+                <button
+                    type="button"
+                    id="exportButton"
+                    class="btn success"
+                >
+                    Export JSON
                 </button>
 
-                <button onclick="document.getElementById('importFile').click()"
-                    class="import-btn">
-                    ⬆ Import JSON
-                </button>
+                <label for="importFile" class="btn secondary">
+                    Import JSON
+                </label>
 
-                <button onclick="resetData()" class="reset-btn">
-                    ↻ Reset Data
-                </button>
+                <input
+                    type="file"
+                    id="importFile"
+                    accept=".json,application/json"
+                    hidden
+                >
 
             </div>
 
-            <input type="file" id="importFile"
-                accept=".json,application/json" hidden>
-
-            <p id="message"></p>
+            <p id="fileMessage" class="message"></p>
 
         </section>
 
-        <!-- Footer -->
-        <footer>
-            <p>JavaScript Experiment Lab | Student Record Explorer</p>
-            <p>Functions • Arrays • Strings • Objects • File Handling</p>
-        </footer>
+    </main>
 
-    </div>
-
-    <script src="script.js"></script>
+    <footer>
+        <p>JavaScript Experiment Lab</p>
+        <p>Student Record Explorer | Developed using HTML, CSS and JavaScript</p>
+    </footer>
 
 </body>
 </html>
