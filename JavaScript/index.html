@@ -7,51 +7,161 @@
 
     <title>Student Record Explorer</title>
 
-    <link rel="stylesheet" href="./style.css">
-    <script src="./script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header class="header">
-        <h1>🎓 Student Record Explorer</h1>
-        <p>JavaScript Experiment Lab</p>
-        <small>Functions | Arrays | Strings | Objects | File Handling</small>
-    </header>
+<div class="app-layout">
 
-    <main class="container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
 
-        <section class="welcome">
-            <h2>Student Management Dashboard</h2>
-            <p>Manage student records using JavaScript.</p>
+        <div class="brand">
+            <div class="brand-logo">S</div>
+            <div>
+                <h2>Student<span>Hub</span></h2>
+                <small>ACADEMIC MANAGEMENT</small>
+            </div>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="navigation">
+            <a href="#dashboard" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="#addStudent" class="nav-link">
+                <span>＋</span> Add Student
+            </a>
+
+            <a href="#records" class="nav-link">
+                <span>▤</span> Student Records
+            </a>
+
+            <a href="#fileManagement" class="nav-link">
+                <span>⇅</span> File Management
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <div class="help-icon">✦</div>
+                <h3>JavaScript Lab</h3>
+                <p>Learn by building real-world applications.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="online-dot"></span>
+                System Online
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Dashboard</p>
+                <h1>Student Dashboard</h1>
+            </div>
+
+            <div class="profile">
+                <div class="profile-icon">🎓</div>
+                <div>
+                    <strong>Student Portal</strong>
+                    <small>Academic Overview</small>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-banner" id="dashboard">
+
+            <div class="welcome-content">
+                <span class="welcome-tag">✦ STUDENT MANAGEMENT SYSTEM</span>
+
+                <h2>Manage Your Students.<br>
+                    Track Their <span>Success.</span>
+                </h2>
+
+                <p>
+                    A smarter way to organize student records,
+                    monitor academic performance and manage data.
+                </p>
+
+                <a href="#addStudent" class="welcome-button">
+                    + Add New Student
+                </a>
+            </div>
+
+            <div class="welcome-decoration">
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+                <div class="welcome-emoji">🎓</div>
+            </div>
+
         </section>
+
 
         <!-- STATISTICS -->
-
-        <section class="stats">
+        <section class="dashboard">
 
             <div class="stat-card">
-                <h3>Total Students</h3>
-                <p id="totalStudents">0</p>
+                <div class="stat-top">
+                    <div class="stat-icon purple">♙</div>
+                    <span class="stat-label">STUDENTS</span>
+                </div>
+
+                <h2 id="totalStudents">0</h2>
+                <p>Total Registered Students</p>
             </div>
 
             <div class="stat-card">
-                <h3>Average Marks</h3>
-                <p id="averageMarks">0</p>
+                <div class="stat-top">
+                    <div class="stat-icon blue">▥</div>
+                    <span class="stat-label">PERFORMANCE</span>
+                </div>
+
+                <h2><span id="averageMarks">0</span><small>/100</small></h2>
+                <p>Average Academic Score</p>
             </div>
 
             <div class="stat-card">
-                <h3>Highest Mark</h3>
-                <p id="highestMark">0</p>
+                <div class="stat-top">
+                    <div class="stat-icon orange">★</div>
+                    <span class="stat-label">TOP SCORE</span>
+                </div>
+
+                <h2><span id="highestMark">0</span><small>/100</small></h2>
+                <p>Highest Student Mark</p>
             </div>
 
         </section>
 
+
         <!-- ADD STUDENT -->
+        <section class="card" id="addStudent">
 
-        <section class="panel">
+            <div class="section-title">
+                <div>
+                    <span class="eyebrow">STUDENT MANAGEMENT</span>
+                    <h2>Add New Student</h2>
+                    <p>Enter student academic information below.</p>
+                </div>
 
-            <h2>Add New Student</h2>
+                <div class="section-symbol">＋</div>
+            </div>
 
             <form id="studentForm">
 
@@ -60,82 +170,71 @@
                     <input
                         type="text"
                         id="studentName"
-                        placeholder="Enter student name"
-                        required
-                    >
+                        placeholder="Enter full name"
+                        required>
                 </div>
 
                 <div class="form-group">
-                    <label for="studentSubject">Subject</label>
+                    <label for="subject">Subject</label>
                     <input
                         type="text"
-                        id="studentSubject"
+                        id="subject"
                         placeholder="Enter subject"
-                        required
-                    >
+                        required>
                 </div>
 
                 <div class="form-group">
-                    <label for="studentMark">Student Marks</label>
+                    <label for="mark">Academic Marks</label>
                     <input
                         type="number"
-                        id="studentMark"
-                        placeholder="Enter marks"
+                        id="mark"
+                        placeholder="0 - 100"
                         min="0"
                         max="100"
-                        step="1"
-                        required
-                    >
+                        required>
                 </div>
 
-                <button type="submit" class="btn primary">
-                    Add Student
+                <button type="submit" class="primary-btn">
+                    + Add Student Record
                 </button>
 
             </form>
 
-            <p id="formMessage" class="message"></p>
-
         </section>
 
-        <!-- SEARCH -->
-
-        <section class="panel">
-
-            <h2>Search Students</h2>
-
-            <input
-                type="search"
-                id="searchInput"
-                placeholder="Search by name or subject..."
-            >
-
-        </section>
 
         <!-- STUDENT TABLE -->
+        <section class="card" id="records">
 
-        <section class="panel">
+            <div class="section-title records-heading">
+                <div>
+                    <span class="eyebrow">ACADEMIC DATABASE</span>
+                    <h2>Student Records</h2>
+                    <p>View and manage all registered students.</p>
+                </div>
 
-            <div class="section-heading">
-                <h2>Student Records</h2>
-
-                <button id="resetButton" class="btn secondary" type="button">
-                    Reset Samples
-                </button>
+                <div class="record-badge">● Live Records</div>
             </div>
 
-            <div class="table-wrapper">
+            <div class="search-wrapper">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by student name or subject...">
+            </div>
+
+            <div class="table-container">
 
                 <table>
-
                     <thead>
                         <tr>
                             <th>ID</th>
-                            <th>Name</th>
-                            <th>Subject</th>
-                            <th>Marks</th>
-                            <th>Grade</th>
-                            <th>Action</th>
+                            <th>STUDENT NAME</th>
+                            <th>SUBJECT</th>
+                            <th>MARKS</th>
+                            <th>GRADE</th>
+                            <th>ACTION</th>
                         </tr>
                     </thead>
 
@@ -151,47 +250,81 @@
 
         </section>
 
-        <!-- JSON FILE HANDLING -->
 
-        <section class="panel">
+        <!-- FILE MANAGEMENT -->
+        <section class="card" id="fileManagement">
 
-            <h2>JSON File Handling</h2>
+            <div class="section-title">
+                <div>
+                    <span class="eyebrow">DATA OPERATIONS</span>
+                    <h2>Import & Export</h2>
+                    <p>Securely manage your student records using JSON files.</p>
+                </div>
 
-            <p>Import and export student records.</p>
+                <div class="section-symbol">⇅</div>
+            </div>
 
-            <div class="file-buttons">
+            <div class="file-panel">
 
-                <button
-                    type="button"
-                    id="exportButton"
-                    class="btn success"
-                >
-                    Export JSON
-                </button>
+                <div class="file-description">
+                    <div class="file-icon">📁</div>
+                    <div>
+                        <h3>Student Data Backup</h3>
+                        <p>Save your records or restore previously exported data.</p>
+                    </div>
+                </div>
 
-                <label for="importFile" class="btn secondary">
-                    Import JSON
-                </label>
+                <div class="button-group">
+
+                    <button onclick="exportJSON()" class="export-btn">
+                        ↓ Export JSON
+                    </button>
+
+                    <button
+                        onclick="document.getElementById('importFile').click()"
+                        class="import-btn">
+                        ↑ Import JSON
+                    </button>
+
+                    <button onclick="resetData()" class="reset-btn">
+                        ↻ Reset Data
+                    </button>
+
+                </div>
 
                 <input
                     type="file"
                     id="importFile"
                     accept=".json,application/json"
-                    hidden
-                >
+                    hidden>
+
+                <p id="message" role="status" aria-live="polite"></p>
 
             </div>
 
-            <p id="fileMessage" class="message"></p>
-
         </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <div>
+                <strong>StudentHub</strong>
+                <span> | JavaScript Experiment Lab</span>
+            </div>
+
+            <p>
+                Built with HTML • CSS • JavaScript
+            </p>
+
+            <p>© 2026 Student Record Explorer</p>
+        </footer>
 
     </main>
 
-    <footer>
-        <p>JavaScript Experiment Lab</p>
-        <p>Student Record Explorer | Developed using HTML, CSS and JavaScript</p>
-    </footer>
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
+
