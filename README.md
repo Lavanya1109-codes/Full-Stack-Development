@@ -1,82 +1,66 @@
-# Full Stack Development 
+# Student Record Explorer
 
-## About This Repository
+## JavaScript Experiment Lab
 
-Welcome to my Full Stack Development Learning Journal!
+### Project Description
 
-This repository documents my learning journey in Full Stack Development. It includes the concepts, tools, technologies, installation procedures, practical exercises and projects that I learn throughout the course.
+Student Record Explorer is a browser-based
+student management application developed using
+HTML, CSS and JavaScript.
 
-The main objective of this journal is to understand how frontend, backend and database technologies work together to develop complete web applications.
+It allows users to add, search, delete and manage
+student academic records.
 
-## Learning Objectives
+## Technologies Used
 
-- Understand the fundamentals of Full Stack Development.
-- Learn frontend and backend technologies.
-- Understand database management and connectivity.
-- Practise coding using different development tools.
-- Develop interactive and responsive web applications.
-- Gain practical experience through hands-on exercises and projects.
+- HTML5
+- CSS3
+- JavaScript
+- JSON
+- Browser File API
 
+## JavaScript Concepts Implemented
 
-## Learning Roadmap
+1. Functions
+2. Arrays
+3. Strings
+4. Objects
+5. File Handling
 
-1. Foundation of Full Stack Development
-2. Frontend Development Fundamentals
-3. Node.js Installation and Practice
-4. Express.js Installation and Practice
-5. React.js Installation and Practice
-6. MongoDB Installation and Practice
-7. Angular Installation and Practice
-8. Full Stack Application Development
+## Features
 
-## Weekly Learning Journals
+- Add student records
+- Search students by name or subject
+- Delete student records
+- Calculate average marks
+- Find highest marks
+- Calculate student grades
+- Export student records as JSON
+- Import JSON files
+- Reset sample records
 
-This section contains my weekly learning activities, practical exercises, commands, outputs and screenshots.
+## Project Structure
 
-| Week | Topics | Journal |
-|---|---|---|
-| Week 1 | Foundation of Full Stack Development tools and technologies | [View Week 1](Journals/Week1-Journal.md) |
-| Week 2 | Basic Frameworks | [View Week 2](Journals/Week2-Journal.md) |
+javascript-experiment-lab/
 
+- index.html
+- style.css
+- script.js
+- README.md
 
-*Update the topics and links according to your actual weekly activities.*
+## How to Run
 
-## Practical Exercises
+1. Download the project.
+2. Open the project folder.
+3. Open index.html in Google Chrome.
+4. Start managing student records.
 
-The practical exercises include:
+## Deployment
 
-- Installing and configuring development tools.
-- Creating and executing JavaScript programs.
-- Developing a basic Express.js server.
-- Creating React components.
-- Performing MongoDB database operations.
-- Creating Angular applications.
-- Testing applications using browsers and development tools.
-
-## Repository Structure
-
-```text
-Full-Stack-Development/
-│
-├── README.md
-│
-├── Journals/
-│   ├── Week1-Journal.md
-│   ├── Week2-Journal.md
-│   
-```
-
-## Learning Outcomes
-
-Through this learning journey, I aim to:
-
-- Understand the complete web development process.
-- Develop frontend interfaces and backend applications.
-- Connect applications with databases.
-- Use modern development tools effectively.
-- Build and test full stack web applications.
-- Improve programming and problem-solving skills.
+The project can be published using GitHub Pages.
 
 ## Conclusion
 
-This repository serves as a record of my continuous learning and practical experience in Full Stack Development. It will be updated regularly with new concepts, exercises, screenshots and projects as I progress through the course.
+This project demonstrates the practical
+implementation of JavaScript functions, arrays,
+strings, objects and browser file handling.
